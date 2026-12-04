@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+  <defs>
+    <radialGradient id="glowIndigo" cx="18%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#0A0E18" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowEmerald" cx="84%" cy="82%" r="52%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0A0E18" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="brandGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="65%" stop-color="#E0E7FF"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="iconGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="1" stroke-opacity="0.35"/>
+    </pattern>
+  </defs>
+
+  <!-- Base Canvas -->
+  <rect width="1280" height="640" fill="#0A0E18"/>
+  <rect width="1280" height="640" fill="url(#grid)"/>
+  <rect width="1280" height="640" fill="url(#glowIndigo)"/>
+  <rect width="1280" height="640" fill="url(#glowEmerald)"/>
+
+  <!-- Subtle Outer Border -->
+  <rect x="16" y="16" width="1248" height="608" rx="18" fill="none" stroke="#26334D" stroke-width="1.5"/>
+
+  <!-- ================= LEFT BRAND COLUMN ================= -->
+  <!-- Brand Icon + Tag Pill -->
+  <rect x="72" y="84" width="44" height="44" rx="11" fill="url(#iconGrad)"/>
+  <path d="M94 94 L106 99 V108 C106 115 101 120 94 123 C87 120 82 115 82 108 V99 Z" fill="none" stroke="#0A0E18" stroke-width="2.6" stroke-linejoin="round"/>
+  <circle cx="94" cy="107" r="3" fill="#0A0E18"/>
+
+  <rect x="130" y="92" width="196" height="28" rx="14" fill="#1E264C" stroke="#6366F1" stroke-width="1"/>
+  <circle cx="147" cy="106" r="4" fill="#38BDF8"/>
+  <text x="159" y="111" fill="#E0E7FF" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="700" letter-spacing="0.8">NATIVE RUST • F&amp;F TOOL</text>
+
+  <!-- Main Title -->
+  <text x="72" y="206" fill="url(#brandGrad)" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="70" font-weight="800" letter-spacing="-1.5">CipherForge</text>
+
+  <!-- Tagline -->
+  <text x="72" y="254" fill="#CBD5E1" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="22" font-weight="500">TLS Cipher Suite Scanner &amp; Evolutionary Optimizer</text>
+  <text x="72" y="286" fill="#94A3B8" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="17" font-weight="400">Automated Xray 26+ benchmarking for VLESS, Trojan &amp; VMess</text>
+
+  <!-- Feature Pills 2x2 -->
+  <!-- Pill 1 -->
+  <rect x="72" y="332" width="256" height="48" rx="10" fill="#111827" stroke="#26334D" stroke-width="1.2"/>
+  <circle cx="94" cy="356" r="5" fill="#6366F1"/>
+  <text x="108" y="361" fill="#F8FAFC" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="15" font-weight="600">Evolutionary DNA Engine</text>
+
+  <!-- Pill 2 -->
+  <rect x="342" y="332" width="256" height="48" rx="10" fill="#111827" stroke="#26334D" stroke-width="1.2"/>
+  <circle cx="364" cy="356" r="5" fill="#10B981"/>
+  <text x="378" y="361" fill="#F8FAFC" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="15" font-weight="600">Xray Core Manager</text>
+
+  <!-- Pill 3 -->
+  <rect x="72" y="394" width="256" height="48" rx="10" fill="#111827" stroke="#26334D" stroke-width="1.2"/>
+  <circle cx="94" cy="418" r="5" fill="#38BDF8"/>
+  <text x="108" y="423" fill="#F8FAFC" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="15" font-weight="600">1-Click Auto-Updater</text>
+
+  <!-- Pill 4 -->
+  <rect x="342" y="394" width="256" height="48" rx="10" fill="#111827" stroke="#26334D" stroke-width="1.2"/>
+  <circle cx="364" cy="418" r="5" fill="#C084FC"/>
+  <text x="378" y="423" fill="#F8FAFC" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="15" font-weight="600">Ping / DL / UL Benchmarks</text>
+
+  <!-- Footer Repo Bar -->
+  <rect x="72" y="504" width="382" height="42" rx="9" fill="#090D16" stroke="#26334D" stroke-width="1"/>
+  <circle cx="94" cy="525" r="4.5" fill="#34D399"/>
+  <text x="109" y="530" fill="#94A3B8" font-family="JetBrains Mono, Cascadia Code, Consolas, monospace" font-size="15" font-weight="500">github.com/NetForgeDev/CipherForge</text>
+
+  <!-- ================= RIGHT UI MOCKUP WINDOW ================= -->
+  <rect x="652" y="76" width="556" height="488" rx="14" fill="#111827" stroke="#2D3D5E" stroke-width="1.5"/>
+
+  <!-- Window Titlebar -->
+  <path d="M666 76 H1194 A14 14 0 0 1 1208 90 V124 H652 V90 A14 14 0 0 1 666 76 Z" fill="#162033"/>
+  <line x1="652" y1="124" x2="1208" y2="124" stroke="#26334D" stroke-width="1"/>
+  <circle cx="678" cy="100" r="5.5" fill="#F43F5E"/>
+  <circle cx="696" cy="100" r="5.5" fill="#FBBF24"/>
+  <circle cx="714" cy="100" r="5.5" fill="#10B981"/>
+  <text x="736" y="105" fill="#F8FAFC" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="14" font-weight="700">CipherForge</text>
+
+  <!-- Xray Ready Pill -->
+  <rect x="978" y="87" width="100" height="26" rx="6" fill="#0E2E2A" stroke="#10B981" stroke-width="1"/>
+  <text x="991" y="104" fill="#34D399" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5" font-weight="700">Xray v26.12</text>
+
+  <!-- Running Status Pill -->
+  <rect x="1088" y="87" width="102" height="26" rx="6" fill="#0E2E2A" stroke="#10B981" stroke-width="1"/>
+  <circle cx="1104" cy="100" r="4" fill="#34D399"/>
+  <text x="1115" y="104" fill="#34D399" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5" font-weight="700">RUNNING</text>
+
+  <!-- 3 KPI Cards -->
+  <!-- KPI 1 -->
+  <rect x="672" y="142" width="164" height="80" rx="9" fill="#0D1424" stroke="#26334D" stroke-width="1"/>
+  <circle cx="688" cy="161" r="3.8" fill="#10B981"/>
+  <text x="698" y="165" fill="#94A3B8" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11" font-weight="700">FOUND</text>
+  <text x="686" y="205" fill="#F8FAFC" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="25" font-weight="800">5 / 5</text>
+
+  <!-- KPI 2 -->
+  <rect x="848" y="142" width="164" height="80" rx="9" fill="#0D1424" stroke="#26334D" stroke-width="1"/>
+  <circle cx="864" cy="161" r="3.8" fill="#FBBF24"/>
+  <text x="874" y="165" fill="#94A3B8" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11" font-weight="700">BEST PING</text>
+  <text x="862" y="205" fill="#F8FAFC" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="25" font-weight="800">118 ms</text>
+
+  <!-- KPI 3 -->
+  <rect x="1024" y="142" width="164" height="80" rx="9" fill="#0D1424" stroke="#26334D" stroke-width="1"/>
+  <circle cx="1040" cy="161" r="3.8" fill="#C084FC"/>
+  <text x="1050" y="165" fill="#94A3B8" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11" font-weight="700">BEST UPLOAD</text>
+  <text x="1038" y="205" fill="#F8FAFC" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="25" font-weight="800">640 KB/s</text>
+
+  <!-- Action Bar & Progress -->
+  <rect x="672" y="236" width="516" height="72" rx="9" fill="#0D1424" stroke="#26334D" stroke-width="1"/>
+  <rect x="688" y="249" width="114" height="28" rx="6" fill="#10B981"/>
+  <text x="706" y="267" fill="#0A0E18" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="800">Start Search</text>
+
+  <rect x="812" y="249" width="106" height="28" rx="6" fill="#1E264C" stroke="#6366F1" stroke-width="1"/>
+  <text x="826" y="267" fill="#F8FAFC" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12" font-weight="600">Copy Best CS</text>
+
+  <rect x="928" y="249" width="124" height="28" rx="6" fill="#2E1C48" stroke="#C084FC" stroke-width="1"/>
+  <text x="941" y="267" fill="#F8FAFC" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12" font-weight="600">Copy Best Config</text>
+
+  <text x="1144" y="268" fill="#34D399" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="13.5" font-weight="700">85%</text>
+
+  <rect x="688" y="289" width="484" height="8" rx="4" fill="#1A2336"/>
+  <rect x="688" y="289" width="412" height="8" rx="4" fill="url(#barGrad)"/>
+
+  <!-- Live Console Viewport -->
+  <rect x="672" y="322" width="516" height="222" rx="9" fill="#090D16" stroke="#26334D" stroke-width="1"/>
+
+  <!-- Console Tabs -->
+  <rect x="686" y="334" width="96" height="24" rx="5" fill="#1E264C" stroke="#6366F1" stroke-width="1"/>
+  <text x="698" y="350" fill="#F8FAFC" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5" font-weight="700">Live Console</text>
+
+  <rect x="790" y="334" width="126" height="24" rx="5" fill="#1A2336" stroke="#26334D" stroke-width="1"/>
+  <text x="802" y="350" fill="#94A3B8" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5" font-weight="600">Working Results (5)</text>
+
+  <line x1="672" y1="368" x2="1188" y2="368" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Console Log Lines -->
+  <text x="688" y="393" fill="#38BDF8" font-family="JetBrains Mono, Cascadia Code, Consolas, monospace" font-size="12">[16:20:04] Engine: Engineered (DNA + Mutation)</text>
+  <text x="688" y="418" fill="#34D399" font-family="JetBrains Mono, Cascadia Code, Consolas, monospace" font-size="12">[16:20:08] [1/40] [Eng(256|Cip|13s)] [PASS] 118ms | UL 640KB/s</text>
+  <text x="688" y="440" fill="#C084FC" font-family="JetBrains Mono, Cascadia Code, Consolas, monospace" font-size="11.5">  -&gt; TLS_AES_256_GCM_SHA384:TLS_CHACHA20_POLY1305_SHA256:...</text>
+  <text x="688" y="465" fill="#FB7185" font-family="JetBrains Mono, Cascadia Code, Consolas, monospace" font-size="12">[16:20:13] [2/40] [Eng(128|Rsa|11s)] [FAIL] Ping timeout</text>
+  <text x="688" y="490" fill="#34D399" font-family="JetBrains Mono, Cascadia Code, Consolas, monospace" font-size="12">[16:20:17] [3/40] [Mut(256|Auth|12s)] [PASS] 124ms | UL 590KB/s</text>
+  <text x="688" y="515" fill="#38BDF8" font-family="JetBrains Mono, Cascadia Code, Consolas, monospace" font-size="12">[16:20:22] Saved 5 working cipher(s) to working_ciphers.txt</text>
+</svg>

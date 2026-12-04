@@ -1,8 +1,12 @@
 [package]
 name = "CipherForge"
-version = "1.2.0"
+version = "1.2.1"
 edition = "2024"
 build = "build.rs"
+license = "GPL-3.0-only"
+authors = ["NetForgeDev"]
+repository = "https://github.com/NetForgeDev/CipherForge"
+description = "TLS Cipher Suite Scanner & Evolutionary Optimizer for the F&F Method"
 
 [dependencies]
 eframe = { version = "0.37", default-features = false, features = ["glow", "default_fonts", "clipboard", "links", "system_fonts"] }
