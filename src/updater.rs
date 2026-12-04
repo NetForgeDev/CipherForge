@@ -41,12 +41,25 @@ fn append_path_suffix(path: &Path, suffix: &str) -> PathBuf {
 }
 
 pub fn cleanup_old_self_update_binary() {
-    if let Ok(exe) = std::env::current_exe() {
-        let old = append_path_suffix(&exe, ".old");
-        if old.exists() {
-            let _ = std::fs::remove_file(&old);
-        }
+    let Ok(exe) = std::env::current_exe() else {
+        return;
+    };
+    let old = append_path_suffix(&exe, ".old");
+    if !old.exists() {
+        return;
     }
+    if std::fs::remove_file(&old).is_ok() {
+        return;
+    }
+    // Exiting process may briefly hold the Windows file lock right after self-update restart.
+    std::thread::spawn(move || {
+        for _ in 0..20 {
+            std::thread::sleep(Duration::from_millis(250));
+            if !old.exists() || std::fs::remove_file(&old).is_ok() {
+                break;
+            }
+        }
+    });
 }
 
 pub fn resolve_base_dir() -> PathBuf {

@@ -39,6 +39,7 @@ Modular Rust layout (`License: GNU GPL v3.0`, Windows EXE metadata embedded in `
 - `src/ui/mod.rs`: `CipherStudioApp` state, background task polling, header, collapsible settings sidebar, main workspace, and `eframe::App` impl.
 - `.github/workflows/release.yml`: Triggered on `v*` tag push; builds Windows x64 release binary, bundles latest `xray.exe` from `patterniha/Xray-core`, zips, and publishes to GitHub Releases.
 - `assets/`: Original copyright-free branding assets (`icon.svg` → `icon.png`/`icon.ico`, `social-preview.svg`, `preview.png`).
+- `.cargo/config.toml`: Enables `+crt-static` on Windows MSVC targets for zero `vcruntime140.dll` / VC++ Redistributable dependency.
 
 ---
 
@@ -53,6 +54,7 @@ Modular Rust layout (`License: GNU GPL v3.0`, Windows EXE metadata embedded in `
   - Extract ONLY the target binary (`xray.exe`/`xray` or `CipherForge.exe`/`CipherForge`) — NEVER extract `.dat` files or docs.
   - Always scope `File` / `ZipArchive` handles so they drop BEFORE `TempGuard` deletes the temporary ZIP (Windows cannot unlink open files).
 - **Scan Safety Lock:** Block Xray replacement and app self-update while `self.is_running` is `true`.
+- **Windows Icon & `.old` Cleanup:** Keep `assets/icon.ico` at **max `256×256`** (Windows `.ico` specification limit) with `cargo:rerun-if-changed=assets/icon.ico` in `build.rs`; self-update `.old` cleanup retries asynchronously on startup to wait out Windows file-lock release.
 
 ---
 
